@@ -1,0 +1,6 @@
+{
+  "name": "Tathya Store — Billing & Inventory",
+  "description": "Offline-first GST billing, real-time inventory, thermal receipt printing (80mm/58mm), digital receipts, and daily sales analytics for Tathya Store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
